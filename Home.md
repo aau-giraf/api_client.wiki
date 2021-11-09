@@ -1,4 +1,5 @@
-The api-client is a dart package used by the weekplanner application. The package controls the requests to the web-api, and it is also in charge of receiving and intepreting the response so that they are understandable by the weekplanner application.
+The api-client is a dart package used by the weekplanner application. 
+The responsibility of the package is to provide http request functionality to the frontend, thereby facilitating the communication between frontend and backend. In addition to handling requests it also represents the response in a way the frontend can understand and utilize.
 
 # Pull-requests
 For this repository pull-requests are created whenever a feature needs to be merged with the develop-branch. For each pull-request you will need two people from your semester to approve your code. 
